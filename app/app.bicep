@@ -10,7 +10,7 @@ param postgresPassword string
 param redisImage string
 
 resource votingApp 'Radius.Core/applications@2025-08-01-preview' = {
-  name: 'example-voting-app'
+  name: 'example-voting-app1'
   properties: {
     environment: environment
   }
